@@ -1,5 +1,5 @@
 # Hi there, I'm Ziad 👋
-I am a Master's student in Data Science at the University of Toronto. I focus on credit risk modelling, time-series forecasting, and financial data analysis. I enjoy the engineering challenge of building end-to-end ML pipelines, turning messy raw datasets into clean, reliable pipelines ready for predictive modeling. Currently, I am exploring the intersection of traditional econometrics and deep learning (LSTMs/RNNs) to improve forecast accuracy. Most of my repositories reflect independent analyses, academic coursework, and end-to-end engineering projects related to my Master's studies.
+I am a Master's student in Data Science at the University of Toronto. I focus on credit risk modelling, time-series forecasting, and financial data analysis. I enjoy the engineering challenge of building end-to-end ML pipelines, turning messy raw datasets into clean, reliable pipelines ready for predictive modeling. Most of my repositories reflect independent analyses, academic coursework, and projects related to my Master's studies or interests.
 
 My core interests include: Credit Risk Modelling, Time-Series Forecasting, Financial Econometrics, Neural Networks, and Deep Learning.
 
